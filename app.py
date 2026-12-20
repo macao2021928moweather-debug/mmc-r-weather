@@ -291,7 +291,7 @@ def update_weather_data():
         elif t >= 23: return "#FFE082", "black"
         elif t >= 18: return "#FFF59D", "black"
         elif t >= 12.5: return "#C5E1A5", "black"
-        elif t >= 8: return "#A7FFEB", "black"
+        elif t >= 7.5: return "#A7FFEB", "black"
         elif t >= 5: return "#90CAF9", "black"
         else: return "#CE93D8", "black"
     def get_humid_c(h):
